@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tourist Places in India</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        /* Main header with background image */
+        .main-header {
+            background-image: url('https://images.unsplash.com/photo-1584395630827-860eee694d7b?auto=format&fit=crop&w=1470&q=80'); /* Replace with your own image */
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .main-header h1 {
+            font-size: 50px;
+            margin: 0;
+            text-shadow: 2px 2px 5px #000;
+        }
+
+        .introduction {
+            text-align: center;
+            padding: 20px;
+            font-size: 18px;
+        }
+
+        /* Tourist place container */
+        .tourist-place {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin: 40px 10%;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .tourist-place .content {
+            flex: 1;
+        }
+
+        .tourist-place img {
+            max-width: 300px;
+            height: auto;
+            margin-left: 20px;
+            border-radius: 10px;
+        }
+
+        .tourist-place ul {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+
+        .tourist-place ol {
+            margin-left: 20px;
+        }
+
+        @media (max-width: 768px) {
+            .tourist-place {
+                flex-direction: column;
+                text-align: center;
+            }
+            .tourist-place img {
+                margin-left: 0;
+                margin-top: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-header">
+        <h1>Tourist Places in India</h1>
+    </div>
+
+    <div class="introduction">
+        India is a land of diverse culture, history, and scenic beauty. From majestic mountains to serene beaches, India offers countless tourist attractions to explore.
+    </div>
+
+    <!-- Tourist Places -->
+    <div class="tourist-place">
+        <div class="content">
+            <ul>
+                <li>Delhi
+                    <ol>
+                        <li>It is the National Capital of India.</li>
+                        <li>It has historical places like Qutub Minar, Red Fort, India Gate, and Rashtrapati Bhavan.</li>
+                    </ol>
+                </li>
+            </ul>
+        </div>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Qutub_Minar_in_New_Delhi_03-2016_img3.jpg/320px-Qutub_Minar_in_New_Delhi_03-2016_img3.jpg" alt="Delhi">
+    </div>
+
+    <div class="tourist-place">
+        <div class="content">
+            <ul>
+                <li>Agra
+                    <ol>
+                        <li>Home to the famous Taj Mahal.</li>
+                        <li>Has other attractions like Agra Fort and Fatehpur Sikri.</li>
+                    </ol>
+                </li>
+            </ul>
+        </div>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Taj-Mahal.jpg/320px-Taj-Mahal.jpg" alt="Agra">
+    </div>
+
+    <div class="tourist-place">
+        <div class="content">
+            <ul>
+                <li>Jaipur
+                    <ol>
+                        <li>Known as the Pink City of India.</li>
+                        <li>Famous for Hawa Mahal, Amer Fort, and City Palace.</li>
+                    </ol>
+                </li>
+            </ul>
+        </div>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Hawa_Mahal_Jaipur.jpg/320px-Hawa_Mahal_Jaipur.jpg" alt="Jaipur">
+    </div>
+
+    <div class="tourist-place">
+        <div class="content">
+            <ul>
+                <li>Kerala
+                    <ol>
+                        <li>Known for beautiful backwaters and hill stations.</li>
+                        <li>Famous destinations: Alleppey, Munnar, and Kochi.</li>
+                    </ol>
+                </li>
+            </ul>
+        </div>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/Alleppey_Backwaters.jpg/320px-Alleppey_Backwaters.jpg" alt="Kerala">
+    </div>
+
+    <div class="tourist-place">
+        <div class="content">
+            <ul>
+                <li>Goa
+                    <ol>
+                        <li>Popular for beaches and vibrant nightlife.</li>
+                        <li>Famous beaches: Baga, Anjuna, and Palolem.</li>
+                    </ol>
+                </li>
+            </ul>
+        </div>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Palolem_Beach.jpg/320px-Palolem_Beach.jpg" alt="Goa">
+    </div>
+
+</body>
+</html>
